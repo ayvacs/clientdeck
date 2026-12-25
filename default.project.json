@@ -1,0 +1,11 @@
+{
+    "name": "clientdeck",
+    "tree": {
+        "$className": "DataModel",
+        "StarterGui": {
+            "ClientDeck": {
+                "$path": "src"
+            }
+        }
+    }
+}
